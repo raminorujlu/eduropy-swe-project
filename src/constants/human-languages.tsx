@@ -1,0 +1,280 @@
+import { ReactElement } from "react";
+import {
+  IconAzerbaijan,
+  IconBulgaria,
+  IconChina,
+  IconCroatia,
+  IconCzechia,
+  IconDenmark,
+  IconEngland,
+  IconEstonia,
+  IconFrance,
+  IconGeorgia,
+  IconGermany,
+  IconGreece,
+  IconHungary,
+  IconIndia,
+  IconIndonesia,
+  IconIran,
+  IconIsrael,
+  IconItaly,
+  IconJapan,
+  IconKazakhstan,
+  IconKyrgyzstan,
+  IconLatvia,
+  IconLithuania,
+  IconMalaysia,
+  IconNetherlands,
+  IconNorthMacedonia,
+  IconNorway,
+  IconPhilippines,
+  IconPoland,
+  IconPortugal,
+  IconRomania,
+  IconRussia,
+  IconSaudiArabia,
+  IconSerbia,
+  IconSlovakia,
+  IconSlovenia,
+  IconSouthKorea,
+  IconSpain,
+  IconSweden,
+  IconThailand,
+  IconTurkey,
+  IconTurkmenistan,
+  IconUkraine,
+  IconUzbekistan,
+  IconVietnam,
+} from "nucleo-flags";
+
+export const countries: Array<{
+  label: string;
+  value: string;
+  icon: ReactElement;
+}> = [
+  {
+    label: "Arabic",
+    value: "ara",
+    icon: <IconSaudiArabia />,
+  },
+  {
+    label: "Azerbaijani",
+    value: "aze",
+    icon: <IconAzerbaijan />,
+  },
+  {
+    label: "Bulgarian",
+    value: "bul",
+    icon: <IconBulgaria />,
+  },
+  {
+    label: "Chinese",
+    value: "chi",
+    icon: <IconChina />,
+  },
+  {
+    label: "Croatian",
+    value: "hrv",
+    icon: <IconCroatia />,
+  },
+  {
+    label: "Czech",
+    value: "cze",
+    icon: <IconCzechia />,
+  },
+  {
+    label: "Danish",
+    value: "dan",
+    icon: <IconDenmark />,
+  },
+  {
+    label: "Dutch",
+    value: "nld",
+    icon: <IconNetherlands />,
+  },
+  {
+    label: "English",
+    value: "eng",
+    icon: <IconEngland />,
+  },
+  {
+    label: "Estonian",
+    value: "est",
+    icon: <IconEstonia />,
+  },
+  {
+    label: "Filipino",
+    value: "fil",
+    icon: <IconPhilippines />,
+  },
+  {
+    label: "French",
+    value: "fra",
+    icon: <IconFrance />,
+  },
+  {
+    label: "Georgian",
+    value: "geo",
+    icon: <IconGeorgia />,
+  },
+  {
+    label: "German",
+    value: "ger",
+    icon: <IconGermany />,
+  },
+  {
+    label: "Greek",
+    value: "gre",
+    icon: <IconGreece />,
+  },
+  {
+    label: "Hebrew",
+    value: "heb",
+    icon: <IconIsrael />,
+  },
+  {
+    label: "Hindi",
+    value: "hin",
+    icon: <IconIndia />,
+  },
+  {
+    label: "Hungarian",
+    value: "hun",
+    icon: <IconHungary />,
+  },
+  {
+    label: "Indonesian",
+    value: "ind",
+    icon: <IconIndonesia />,
+  },
+  {
+    label: "Italian",
+    value: "ita",
+    icon: <IconItaly />,
+  },
+  {
+    label: "Japanese",
+    value: "jpn",
+    icon: <IconJapan />,
+  },
+  {
+    label: "Kazakh",
+    value: "kaz",
+    icon: <IconKazakhstan />,
+  },
+  {
+    label: "Korean",
+    value: "kor",
+    icon: <IconSouthKorea />,
+  },
+  {
+    label: "Kyrgyz",
+    value: "kir",
+    icon: <IconKyrgyzstan />,
+  },
+  {
+    label: "Latvian",
+    value: "lav",
+    icon: <IconLatvia />,
+  },
+  {
+    label: "Lithuanian",
+    value: "lit",
+    icon: <IconLithuania />,
+  },
+  {
+    label: "Macedonian",
+    value: "mkd",
+    icon: <IconNorthMacedonia />,
+  },
+  {
+    label: "Malay",
+    value: "may",
+    icon: <IconMalaysia />,
+  },
+  {
+    label: "Norwegian",
+    value: "nor",
+    icon: <IconNorway />,
+  },
+  {
+    label: "Persian",
+    value: "fas",
+    icon: <IconIran />,
+  },
+  {
+    label: "Polish",
+    value: "pol",
+    icon: <IconPoland />,
+  },
+  {
+    label: "Portuguese",
+    value: "por",
+    icon: <IconPortugal />,
+  },
+  {
+    label: "Romania",
+    value: "rum",
+    icon: <IconRomania />,
+  },
+  {
+    label: "Russian",
+    value: "rus",
+    icon: <IconRussia />,
+  },
+  {
+    label: "Serbian",
+    value: "srp",
+    icon: <IconSerbia />,
+  },
+  {
+    label: "Slovak",
+    value: "slk",
+    icon: <IconSlovakia />,
+  },
+  {
+    label: "Slovenian",
+    value: "slv",
+    icon: <IconSlovenia />,
+  },
+  {
+    label: "Spanish",
+    value: "spa",
+    icon: <IconSpain />,
+  },
+  {
+    label: "Swedish",
+    value: "swe",
+    icon: <IconSweden />,
+  },
+  {
+    label: "Thai",
+    value: "tha",
+    icon: <IconThailand />,
+  },
+  {
+    label: "Turkish",
+    value: "tur",
+    icon: <IconTurkey />,
+  },
+  {
+    label: "Turkmen",
+    value: "tuk",
+    icon: <IconTurkmenistan />,
+  },
+  {
+    label: "Ukrainian",
+    value: "ukr",
+    icon: <IconUkraine />,
+  },
+  {
+    label: "Uzbek",
+    value: "uzb",
+    icon: <IconUzbekistan />,
+  },
+  {
+    label: "Vietnamese",
+    value: "vie",
+    icon: <IconVietnam />,
+  },
+];
